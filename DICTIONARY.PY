@@ -21,6 +21,28 @@ dictionary = {
         "Wa": "come",
         "Lo": "go"
     }
+"igbo": {
+    "Kedu": "how are you",
+    "Ka ọ dị": "goodbye",
+    "Ndo": "sorry",
+    "Ee": "yes",
+    "Mba": "no",
+    "Echi": "tomorrow",
+    "Taa": "today",
+    "Ụnyaahụ": "yesterday",
+    "Ego": "money",
+    "Ahịa": "market",
+    "Ụgbọala": "car",
+    "Ụzọ": "road",
+    "Ugbo": "farm",
+    "Azụ": "fish",
+    "Anụ": "meat",
+    "Nnụnụ": "bird",
+    "Nkịta": "dog",
+    "Pusi": "cat",
+    "Uwe": "clothes",
+    "Akpụkpọ ụkwụ": "shoes"
+}
 }
 # MAIN PROGRAM
 
