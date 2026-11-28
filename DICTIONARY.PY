@@ -1,5 +1,5 @@
-odictionary = {
-"bura": {
+Dictionary = {
+ "bura": {
         "Lekwa": "enter",
         "Mbiryà": "pinch",
         "delemtà": "sell",
@@ -20,7 +20,7 @@ odictionary = {
         "Kwasuku": "market",
         "Dùwàri": "hide",
         "Kuhyi": "king"
-    }
+    },
 "hausa": {
     "Yaro": "boy",
     "Yarinya": "girl",
@@ -42,7 +42,7 @@ odictionary = {
     "Cokali": "spoon",
     "Kwano": "bowl",
     "Gishiri": "salt"
-}
+},
     "yoruba": {
         "Bawo": "hello",
         "E kaaro": "good morning",
@@ -64,7 +64,7 @@ odictionary = {
         "Igi": "tree",
         "Wa": "come",
         "Lo": "go"
-    }
+    },
 "igbo": {
     "Kedu": "how are you",
     "Ka ọ dị": "goodbye",
@@ -86,7 +86,7 @@ odictionary = {
     "Pusi": "cat",
     "Uwe": "clothes",
     "Akpụkpọ ụkwụ": "shoes"
-}
+},
 "tiv": {
     "Aôndo": "God",
     "Mngu": "water",
@@ -116,11 +116,11 @@ while True:
 
     print("\n===== MULTILINGUAL DICTIONARY =====")
 
-    print("1. bura")
-    print("2. hausa")
-    print("3. yoruba")
+    print("1. Bura")
+    print("2. Hausa")
+    print("3. Yoruba")
     print("4. Igbo")
-    print("5. Spanish")
+    print("5. Tiv")
 
     print("6. Exit")
 
@@ -129,11 +129,11 @@ while True:
     # LANGUAGE SELECTION
 
     languages = {
-        "1": "hausa",
-        "2": "yoruba",
-        "3": "igbo",
-        "4": "french",
-        "5": "spanish"
+        "1": "Hausa",
+        "2": "Yoruba",
+        "3": "Igbo",
+        "4": "French",
+        "5": "Tiv"
     }
 
     if choice == "6" or choice == "exit":
