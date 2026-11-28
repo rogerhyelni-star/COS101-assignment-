@@ -87,6 +87,28 @@ dictionary = {
     "Uwe": "clothes",
     "Akpụkpọ ụkwụ": "shoes"
 }
+"tiv": {
+    "Aôndo": "God",
+    "Mngu": "water",
+    "Ishima": "heart",
+    "Tar": "land",
+    "Utyo": "food",
+    "Or": "friend",
+    "Wan": "child",
+    "Ter": "father",
+    "Mama": "mother",
+    "Kwase": "woman",
+    "Ortar": "man",
+    "Ikyav": "seed",
+    "Ikyume": "strength",
+    "Mhemba": "people",
+    "Ior": "person",
+    "Aondo": "sky",
+    "Iyuhe": "sun",
+    "Ikyondo": "moon",
+    "Usha": "house",
+    "Tor": "king"
+  }
 }
 # MAIN PROGRAM
 
