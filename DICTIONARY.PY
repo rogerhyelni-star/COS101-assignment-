@@ -152,9 +152,9 @@ while True:
         continue
 
     if choice in languages:
-        selected_language = languages[choice]
+        selected_language = languages[choice].lower()
     else:
-        selected_language = choice
+        selected_language = choice.lower()
 
     print("\nYou selected:", selected_language.upper())
 
@@ -162,14 +162,14 @@ while True:
 
     while True:
 
-        word = input("\nEnter a word (or 'back' to change language): ").strip().lower()
+        word = input("\nEnter a word (or 'back' to change language): ").strip()
 
-        if word == "back":
+        if word. LOWER
             break
 
-        if word in dictionary[selected_language]:
+        if word in Dictionary[selected_language]:
 
-            print("Meaning:", dictionary[selected_language][word])
+            print("Meaning:", Dictionary[selected_language][word])
 
         else:
 
