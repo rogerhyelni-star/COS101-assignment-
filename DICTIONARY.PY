@@ -22,8 +22,6 @@ Dictionary = {
         "Kuhyi": "king"
     },
 
-# Igala Language Dictionary
-
 "igala":{
     "Olo-du-du": "Good morning",
     "Ọlọ'rọka": "Good afternoon",
