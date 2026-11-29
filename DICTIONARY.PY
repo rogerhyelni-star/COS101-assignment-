@@ -22,6 +22,35 @@ Dictionary = {
         "Kuhyi": "king"
     },
 
+# Igala Language Dictionary
+
+"igala":{
+    "Olo-du-du": "Good morning",
+    "Ọlọ'rọka": "Good afternoon",
+    "Ọla'nẹ": "Good evening",
+    "Nago": "Thank you",
+    "Awẹle": "How are you?",
+    "Atah": "Father",
+    "Iye": "Mother",
+    "Ọma": "Child",
+    "Onuku": "Friend",
+    "Ọkọ": "Husband",
+    "Ọya": "Wife",
+    "Uchu": "Yam",
+    "Ẹgwa": "Beans",
+    "Akpa": "Maize",
+    "Ochikapa": "Rice",
+    "Alemu": "Orange",
+    "Ọgede": "Banana",
+    "Ookaa": "One",
+    "Eji": "Two",
+    "Ẹta": "Three",
+    "Ẹlẹ": "Four",
+    "Ẹlu": "Five",
+    "Ọlalẹ": "Welcome",
+    "Abacha": "Cassava",
+    "Ch'ẹgbatugba": "Goodbye"
+},
     "yoruba": {
         "Bawo": "hello",
         "E kaaro": "good morning",
@@ -96,7 +125,7 @@ while True:
     print("\n===== MULTILINGUAL DICTIONARY =====")
 
     print("1. Bura")
-    print("2. Hausa")
+    print("2. Igala")
     print("3. Yoruba")
     print("4. Igbo")
     print("5. Tiv")
@@ -108,10 +137,10 @@ while True:
     # LANGUAGE SELECTION
 
     languages = {
-        "1": "Hausa",
-        "2": "Yoruba",
-        "3": "Igbo",
-        "4": "French",
+        "1": "Bura",
+        "2": "Igala",
+        "3": "Yoruba",
+        "4": "Igbo",
         "5": "Tiv"
     }
 
