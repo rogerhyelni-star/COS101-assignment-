@@ -21,28 +21,7 @@ Dictionary = {
         "Dùwàri": "hide",
         "Kuhyi": "king"
     },
-"hausa": {
-    "Yaro": "boy",
-    "Yarinya": "girl",
-    "Namiji": "man",
-    "Mace": "woman",
-    "Rana": "day",
-    "Dare": "night",
-    "Wata": "month",
-    "Shekara": "year",
-    "Sama": "sky",
-    "Kasa": "ground",
-    "Dutse": "stone",
-    "Dutse": "rock",
-    "Dare": "darkness",
-    "Hanya": "road",
-    "Kofa": "door",
-    "Taga": "window",
-    "Wuka": "knife",
-    "Cokali": "spoon",
-    "Kwano": "bowl",
-    "Gishiri": "salt"
-},
+
     "yoruba": {
         "Bawo": "hello",
         "E kaaro": "good morning",
